@@ -39,6 +39,7 @@ Available models, tools, authentication, and usage reporting depend on the provi
 - [Databricks](https://raw.githubusercontent.com/iolys-company/docs/main/providers/databricks-visual-studio-2026.md): Model Serving endpoints and model capabilities.
 - [Ollama](https://raw.githubusercontent.com/iolys-company/docs/main/providers/ollama-visual-studio-2026.md): Local or remote servers, model installation, context and reasoning, RAM / VRAM controls, and generation performance.
 - [llama.app](https://raw.githubusercontent.com/iolys-company/docs/main/providers/llama-app-visual-studio-2026.md): Local AI on your workstation or your own GPU server, Hugging Face GGUF downloads, model loading, and per-reply timing.
+- [LM Studio](https://raw.githubusercontent.com/iolys-company/docs/main/providers/lm-studio-visual-studio-2026.md): Unreleased iolys integration for local chat, model loading, and context length.
 - [Reasoning and speed](https://raw.githubusercontent.com/iolys-company/docs/main/providers/reasoning.md): Reasoning effort and supported service tiers.
 
 ## Customize your workflow

@@ -87,3 +87,8 @@ The GIF at `assets/diagrams/agent-creator-workflow.gif` is an illustrated exampl
 
 - Checked the final [provider guide from PR #401](https://github.com/iolys-company/iolys/blob/b509e5f5ba2ad40cc4672589e01a3d66f38b9dac/docs/provider/llama_app/README.md) against the merged implementation. [November Update 3](https://github.com/iolys-company/iolys/releases/tag/v2026.11.3.00000) includes that revision. The final implementation reads context presets and memory estimates from the router.
 - Footer labels and timing boundaries follow `ChatPerformanceFormatter`, `LlamaAppProvider` and `OpenAiCompatibleProvider`. The illustrated tooltip reuses the existing Ollama demonstration capture of the shared chat footer. Transfer speed and remaining time follow `DownloadEstimate`.
+
+## LM Studio (December 5, 2026)
+
+- Provider setup, instance selection, and unload behavior follow the [specification](https://github.com/iolys-company/iolys/blob/75af99e0b8581f2788c706e99d24092e264ff93e/spec/lm-studio-provider.md) and [code after review](https://github.com/iolys-company/iolys/commit/75af99e0b8581f2788c706e99d24092e264ff93e). The revised code offers one picker entry per installed model and disables **Unload** in the chat memory panel during an active turn. Automatic context compaction is planned for a second PR.
+- [PR #412](https://github.com/iolys-company/iolys/pull/412) was open as a draft. The latest published version was [November Update 3 Hotfix 1](https://github.com/iolys-company/iolys/releases/tag/v2026.11.3.01000).
