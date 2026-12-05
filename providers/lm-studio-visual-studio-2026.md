@@ -13,7 +13,7 @@ With LM Studio running on your workstation, iolys can send your prompt and conve
 
 ## Connect and run your first model
 
-1. Install LM Studio 0.4.0 or later and open it. Download or import a chat model in LM Studio. [Download LM Studio](https://lmstudio.ai/download)
+1. Install LM Studio 0.4.0 or later and open it. Use **Discover** in LM Studio to find and download a chat model, or import a model you already have. [Download LM Studio](https://lmstudio.ai/download) · [Find models in Discover](https://lmstudio.ai/docs/app/basics/download-model)
 2. In LM Studio, open **Developer** and turn on **Start server**. Keep the API server running while you chat. Its default address is `http://localhost:1234`. [LM Studio API server](https://lmstudio.ai/docs/developer/rest/quickstart)
 3. In the iolys chat model picker, open **Manage Models → Add Provider → LM Studio**. Enter an **Instance name** such as `local`. Set **Server URL** to `http://localhost:1234` or use the address shown in LM Studio if you changed the port.
 4. If **Require Authentication** is enabled in LM Studio, create a token under **Developer → Server Settings → Manage Tokens** and paste it into **API token (optional)**. Otherwise, leave the field blank. Select **Create**. [LM Studio authentication](https://lmstudio.ai/docs/developer/core/authentication)
@@ -22,7 +22,7 @@ With LM Studio running on your workstation, iolys can send your prompt and conve
 
    *Example local connection with authentication disabled. The token field is blank in this example.*
 
-5. Check **Installed models**. You can connect with an empty list. If it is empty, download or import a chat model in LM Studio, then select **Refresh** in iolys.
+5. Check **Installed models**. You can connect with an empty list. After adding a model in LM Studio, select **Refresh** in iolys to update the list.
 6. Return to Chat, open the model picker, and select the installed model under your LM Studio connection. Send a short message such as `What does async/await do in C#? Give a two-sentence explanation.` The first reply can take longer if the model needs to load.
 
 If the connection fails, check that the server is running and that its address matches **Server URL**. If LM Studio rejects the token, update it in the provider panel and select **Connect**.
