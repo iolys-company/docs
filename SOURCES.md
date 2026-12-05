@@ -87,3 +87,9 @@ The GIF at `assets/diagrams/agent-creator-workflow.gif` is an illustrated exampl
 
 - Checked the final [provider guide from PR #401](https://github.com/iolys-company/iolys/blob/b509e5f5ba2ad40cc4672589e01a3d66f38b9dac/docs/provider/llama_app/README.md) against the merged implementation. [November Update 3](https://github.com/iolys-company/iolys/releases/tag/v2026.11.3.00000) includes that revision. The final implementation reads context presets and memory estimates from the router.
 - Footer labels and timing boundaries follow `ChatPerformanceFormatter`, `LlamaAppProvider` and `OpenAiCompatibleProvider`. The illustrated tooltip reuses the existing Ollama demonstration capture of the shared chat footer. Transfer speed and remaining time follow `DownloadEstimate`.
+
+## LM Studio (December 5, 2026)
+
+- Provider setup, instance selection, and unload behavior follow the [specification](https://github.com/iolys-company/iolys/blob/5fa80d71a3b08d127f9d02aa1d1aece780dffc8e/spec/lm-studio-provider.md) and [implementation](https://github.com/iolys-company/iolys/commit/5fa80d71a3b08d127f9d02aa1d1aece780dffc8e). The revision supports explicit alias selection, prefers the instance last loaded manually for the installed-model selection, and protects active Visual Studio and web turns from iolys unload requests. Automatic context compaction is planned for a second PR.
+- [PR #412](https://github.com/iolys-company/iolys/pull/412) was open as a draft. The latest published version was [November Update 3 Hotfix 1](https://github.com/iolys-company/iolys/releases/tag/v2026.11.3.01000).
+- `assets/screenshots/lm-studio/add-provider.png` and `installed-models.png` are off-screen renders of the compiled WPF controls from revision `5fa80d71`, using iolys theme resources and demonstration data. They show the connection form and two loaded instances in the model inventory.

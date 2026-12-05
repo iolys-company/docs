@@ -55,6 +55,8 @@
       href: ../providers/ollama-visual-studio-2026.md
     - name: llama.app
       href: ../providers/llama-app-visual-studio-2026.md
+    - name: LM Studio
+      href: ../providers/lm-studio-visual-studio-2026.md
     - name: API providers
       href: ../providers/api-providers.md
     - name: Reasoning & speed
